@@ -1,0 +1,13 @@
+[package]
+name = "build-py"
+version = "0.1.0"
+edition = "2024"
+description = "A minimal crate that generates Rust code using Python."
+repository = "https://github.com/arteniusss/build-py"
+license = "MIT"
+
+[features]
+default = ["color", "format"]
+color = []
+format = []
+auto-gen = []
